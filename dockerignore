@@ -1,0 +1,38 @@
+# Git
+.git
+.gitignore
+
+# IDEs
+.vscode
+.idea
+*.swp
+*.swo
+
+# Archivos de documentación adicionales
+DOCKER_PUSH_GUIDE.md
+
+# Caché
+__pycache__
+*.pyc
+*.pyo
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+
+# Archivos temporales
+*.tmp
+*.bak
+*.log
+
+# Virtual environments
+venv
+.venv
+env
+
+# Archivos de prueba (mantener ejemplo)
+# unsafe_example.txt se puede excluir si deseas
+
+# Directorios innecesarios
+.git
+.github
