@@ -80,6 +80,12 @@ python banker_algorithm.py example_input.txt
 ```
 
 ### Opción 2: Ejecución con Docker
+El contenedor puede ejecutarse en dos modos:
+
+- **Modo interactivo:** sin argumentos
+- **Modo archivo:** pasando el nombre del archivo como argumento
+
+Nota: El argumento final corresponde al archivo de entrada que será procesado por el programa dentro del contenedor.
 
 #### Construcción de la Imagen
 ```bash
@@ -309,9 +315,7 @@ Resultado: INSEGURO (DEADLOCK POTENCIAL)
 ```
 
 ### Ejemplo Complejo (5 procesos, 3 recursos)
-```
 Usar example_input.txt
-```
 
 ## Troubleshooting
 
